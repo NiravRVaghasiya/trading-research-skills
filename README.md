@@ -6,7 +6,7 @@
 
 *You bring your AI assistant and your data. The bundle brings the research methods.*
 
-[![Version](https://img.shields.io/badge/version-0.15.0-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.16.0-blue)](CHANGELOG.md)
 [![Status](https://img.shields.io/badge/status-ready%20with%20documented%20limitations-yellow)](ROADMAP.md#final-audit-milestone-15)
 [![Skills](https://img.shields.io/badge/skills-115-brightgreen)](skills/README.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
@@ -281,9 +281,11 @@ A strategy or a role is not a skill; they are counted separately.
 
 ## 🚦 Status and limitations
 
-**Version 0.15.0: ready with documented limitations.** The final content,
-research and safety audit found no safety problems or formula errors, and fixed
-eight minor defects. Before you rely on it, know that:
+**Version 0.16.0: ready with documented limitations.** The final content,
+research and safety audit (v0.15.0) found no safety problems or formula errors,
+and fixed eight minor defects. Version 0.16.0 adds `market-sizing`, which was
+added after that audit and has been self-checked only. Before you rely on the
+bundle, know that:
 
 - ⚠️ The audit was an AI review pass, **not an independent human review**.
   Everything stays below version 1.0.0 until a person reviews it.

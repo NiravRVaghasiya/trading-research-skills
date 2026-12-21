@@ -6,6 +6,12 @@ All notable changes are recorded here. The project uses
 
 ## [Unreleased]
 
+## [0.16.0] - 2026-12-21
+
+Adds one skill, `market-sizing`, after the final audit. The 0.15.0 audit
+verdict (ready with documented limitations) still applies to the rest of the
+bundle; the new skill was self-checked only.
+
 ### Added
 - `market-sizing` 0.1.0 in `skills/fundamental-analysis/`: defines the market
   precisely, estimates it bottom-up and top-down and cross-checks the two,

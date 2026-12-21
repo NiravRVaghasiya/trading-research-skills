@@ -6,12 +6,6 @@ All notable changes are recorded here. The project uses
 
 ## [Unreleased]
 
-### Changed
-- `README.md` redesigned: badges, at-a-glance counts, a quick start, install
-  steps for each documented assistant (with tested copy commands for
-  PowerShell and bash), example requests, a "which skill do I need" table,
-  and the status and limitations kept visible.
-
 ## [0.15.0] - 2026-12-21
 
 Final content, research and safety audit (build prompt 15). Verdict:
@@ -43,8 +37,11 @@ method, the eight defects and nine open limitations are in
   e685b5b). `ROADMAP.md` says where its prompt numbers come from.
 
 ### Changed
-- `README.md`: status is now v0.15.0, ready with documented limitations,
-  and the main limits are stated.
+- `README.md`: redesigned with badges, at-a-glance counts, a quick start,
+  install steps for each documented assistant (with tested copy commands for
+  PowerShell and bash), example requests and a "which skill do I need"
+  table. Status is now v0.15.0, ready with documented limitations, and the
+  main limits stay visible.
 - `CONTRIBUTING.md`: content rules for conflicting evidence and PAPER/LIVE
   labels; a release audit step before each release.
 - `COMPATIBILITY.md`: milestone-15 re-check of the structural rules and a

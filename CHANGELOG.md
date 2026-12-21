@@ -6,6 +6,11 @@ All notable changes are recorded here. The project uses
 
 ## [Unreleased]
 
+### Removed
+- `trading-research-skills-build-prompts.md`, the plan used to build the
+  bundle. It is not part of the bundle; it remains in the history at tag
+  `v0.15.0`. `ROADMAP.md` says where its prompt numbers come from.
+
 ## [0.15.0] - 2026-12-21
 
 Final content, research and safety audit (build prompt 15). Verdict:

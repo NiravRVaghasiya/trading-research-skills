@@ -8,7 +8,7 @@
 
 [![Version](https://img.shields.io/badge/version-0.15.0-blue)](CHANGELOG.md)
 [![Status](https://img.shields.io/badge/status-ready%20with%20documented%20limitations-yellow)](ROADMAP.md#final-audit-milestone-15)
-[![Skills](https://img.shields.io/badge/skills-114-brightgreen)](skills/README.md)
+[![Skills](https://img.shields.io/badge/skills-115-brightgreen)](skills/README.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 [![Format](https://img.shields.io/badge/format-Agent%20Skills-8A2BE2)](COMPATIBILITY.md)
 
@@ -42,7 +42,7 @@ auditing a backtest or valuing a company from its cash flows.
 
 ## 📊 At a glance
 
-| 114 | 60 | 14 | 20 | 12 | 15 |
+| 115 | 60 | 14 | 20 | 12 | 15 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | **skills** | **research areas** | **specialist roles** | **strategy definitions** | **report templates** | **worked examples** |
 
@@ -181,6 +181,7 @@ skill's description. A few example requests:
 | *"Check my backtest for look-ahead bias and cost mistakes."* | `backtest-audit` |
 | *"I tried 40 parameter sets. Is the best one real or luck?"* | `multiple-testing-adjustment` |
 | *"Value this company from these three years of statements."* | `dcf-valuation`, `valuation-multiples` |
+| *"How big is the market for restaurant software, and is this company's growth forecast realistic?"* | `market-sizing` |
 | *"How much of my portfolio's risk comes from each fund?"* | `portfolio-risk-decomposition` |
 | *"Plan a paper trade for this breakout, with a stop and target."* | `paper-trade-planning` |
 
@@ -221,6 +222,7 @@ skill's description. A few example requests:
 | Build or review a backtest | `backtest-design`, `backtest-audit` |
 | Know whether a result is luck | `out-of-sample-validation`, `multiple-testing-adjustment` |
 | Research a company | `company-overview`, `financial-statement-analysis` |
+| Size a market or check a growth claim | `market-sizing` |
 | Read the economy or rates | `macro-indicator-analysis`, `rates-yield-curve` |
 | Check a news story or event | `source-verification`, `news-research` |
 | Build, size or stress a portfolio | `portfolio-construction`, `position-sizing`, `portfolio-stress-testing` |
@@ -231,7 +233,7 @@ skill's description. A few example requests:
 ## 📦 What's inside
 
 <details>
-<summary><b>All 15 skill categories (114 skills)</b></summary>
+<summary><b>All 15 skill categories (115 skills)</b></summary>
 
 <br>
 
@@ -243,7 +245,7 @@ skill's description. A few example requests:
 | [`strategy-research`](skills/strategy-research) | 11 | Ideas to testable rules, comparison and rejection |
 | [`backtesting`](skills/backtesting) | 9 | Design, costs, execution and reporting of historical tests |
 | [`statistical-validation`](skills/statistical-validation) | 10 | Out-of-sample, walk-forward, bootstrap, overfitting tests |
-| [`fundamental-analysis`](skills/fundamental-analysis) | 13 | Statements, quality, valuation and investment thesis |
+| [`fundamental-analysis`](skills/fundamental-analysis) | 14 | Statements, quality, valuation, market size and investment thesis |
 | [`macro-analysis`](skills/macro-analysis) | 8 | Economy, central banks, rates, FX, commodities, regimes |
 | [`news-and-sentiment`](skills/news-and-sentiment) | 6 | News, source checking, events and sentiment |
 | [`portfolio-management`](skills/portfolio-management) | 7 | Construction, optimisation, rebalancing, attribution |

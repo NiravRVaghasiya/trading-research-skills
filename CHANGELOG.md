@@ -6,6 +6,22 @@ All notable changes are recorded here. The project uses
 
 ## [Unreleased]
 
+### Added
+- `market-sizing` 0.1.0 in `skills/fundamental-analysis/`: defines the market
+  precisely, estimates it bottom-up and top-down and cross-checks the two,
+  narrows TAM to SAM and SOM, splits growth into volume and price, ranks
+  inputs by sensitivity and checks a company forecast against the market
+  share it implies. Reference `sizing-methods.md` with a synthetic worked
+  example (numbers recomputed). Not covered by the milestone-15 audit.
+
+### Changed
+- Linked `market-sizing` from `competitive-positioning` 0.1.3 (which
+  previously sent market sizing nowhere), `revenue-earnings-analysis` 0.1.3,
+  the Fundamental Analyst role 0.1.1 and `investment-research-coordinator`
+  0.2.2 (new routing row and fallback purpose line).
+- `README.md`: 115 skills; market sizing added to the example requests and
+  the skill finder.
+
 ## [0.15.0] - 2026-12-21
 
 Final content, research and safety audit (build prompt 15). Verdict:

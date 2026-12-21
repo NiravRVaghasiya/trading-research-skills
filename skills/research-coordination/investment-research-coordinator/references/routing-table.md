@@ -4,7 +4,7 @@
 |---|---|
 | Scope | Which skills and roles a company, macro, event or portfolio request needs, in order |
 | Used by | `investment-research-coordinator` |
-| Version | 0.2.1 |
+| Version | 0.2.2 |
 | Last reviewed | 2026-12-21 |
 
 Use the matching row; drop steps that do not change the answer. Skills in
@@ -16,6 +16,7 @@ table) and say so.
 | Request | Lead role | Skills, in order | Review |
 |---|---|---|---|
 | "Research this company" | Fundamental Analyst | company-overview → business-model-analysis → financial-statement-analysis → earnings-quality → profitability-efficiency-analysis → leverage-liquidity-analysis → [capital-allocation, management-governance, competitive-positioning] | If shared |
+| "How big is the market? / Is this growth forecast realistic?" | Fundamental Analyst | market-sizing → [competitive-positioning, revenue-earnings-analysis] | If a valuation depends on it |
 | "Is it cheap?" | Fundamental Analyst | financial-statement-analysis → earnings-quality → valuation-multiples → dcf-valuation (with reverse DCF) | Yes |
 | "Build an investment thesis" | Fundamental Analyst | (company research row) → valuation → investment-thesis | Yes: Investment Thesis Reviewer |
 | "Review my thesis" | Investment Thesis Reviewer | investment-thesis → source-verification → earnings-quality → dcf-valuation → [news-research] | It is the review |
@@ -73,6 +74,7 @@ table) and say so.
 | leverage-liquidity-analysis | Debt, coverage, maturities and liquidity under stress |
 | liquidity-risk | Days and cost to exit positions |
 | management-governance | Incentives, ownership, board and related-party risks |
+| market-sizing | Market definition, TAM/SAM/SOM, two methods cross-checked, implied share of a forecast |
 | market-regime-analysis | Label market regimes with backward-looking rules |
 | performance-attribution | Allocation, selection and currency effects against the benchmark |
 | portfolio-optimization | Optimised weights with estimation error shown |

@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | ID | fundamental-analyst |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 
 ## Mission
 
@@ -35,6 +35,7 @@ forecasts and interpretation.
 | `capital-allocation` | Use of cash | Always |
 | `management-governance` | Board, pay, related parties | Always |
 | `competitive-positioning` | Durability of returns | Always |
+| `market-sizing` | Size and growth of the market; implied share of the forecast | When long-run revenue growth drives the value |
 | `valuation-multiples` | Peers and multiples | Valuation |
 | `dcf-valuation` | Cash-flow value, reverse DCF | Valuation |
 | `investment-thesis` | Thesis and disconfirming evidence | Final step |

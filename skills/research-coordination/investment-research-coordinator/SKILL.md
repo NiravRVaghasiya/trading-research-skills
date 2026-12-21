@@ -3,7 +3,7 @@ name: investment-research-coordinator
 description: Plans and runs fundamental, macroeconomic, news and portfolio research as one assistant - restates the question, identifies whether it concerns a company, the economy and markets, events, or a portfolio and its risks, selects only the needed skills and specialist roles, checks sources, dates and capabilities, lists missing inputs, keeps facts, assumptions, forecasts and interpretations apart, adds a thesis or critic review when warranted, reconciles conflicting evidence and delivers one structured research result without personal advice. Use when a request spans several steps, such as "research this company", "how does the macro backdrop affect my portfolio?", "review my portfolio's risk", "what does this news mean for my holdings?" or "build an investment thesis". Not for a task one skill covers (use it directly), trading strategy and backtest research (trading-research-coordinator) or personal financial advice.
 license: MIT
 metadata:
-  version: "0.2.1"
+  version: "0.2.2"
 ---
 
 # Investment Research Coordinator

@@ -3,7 +3,7 @@ name: revenue-earnings-analysis
 description: Explains a company's revenue and earnings growth - organic versus acquired, currency, price, volume and mix, segment contributions, recurring versus one-off items, an earnings-per-share bridge from operations, interest, tax and share count, seasonality, and results against the company's own guidance or a supplied consensus. Use when a user asks "why did revenue grow?", "how much growth was organic?", "what drove EPS?", "did they beat guidance?" or reviews a results release. Not for the statements themselves (financial-statement-analysis), whether earnings are trustworthy (earnings-quality) or the market reaction to results (earnings-event-research).
 license: MIT
 metadata:
-  version: "0.1.2"
+  version: "0.1.3"
 ---
 
 # Revenue and Earnings Analysis
@@ -137,4 +137,5 @@ Optional further reading in the full repository. This skill works without
 it.
 
 - Skills: `financial-statement-analysis`, `earnings-quality`,
-  `business-model-analysis`, `capital-allocation`, `earnings-event-research`
+  `business-model-analysis`, `capital-allocation`, `earnings-event-research`,
+  `market-sizing`

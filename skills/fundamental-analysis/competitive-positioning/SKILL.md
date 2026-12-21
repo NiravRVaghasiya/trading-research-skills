@@ -1,9 +1,9 @@
 ---
 name: competitive-positioning
-description: Assesses a company's position in its industry and whether its returns can last - market definition and share with sources, industry structure and the five competitive forces, sources of advantage (switching costs, network effects, scale, intangible assets, cost position), evidence from returns, margins and pricing against peers, and threats that could erode the position. Use when a user asks "does this company have a moat?", "who are its competitors?", "can it keep its margins?", "how competitive is the industry?" Not for how the company makes money internally (business-model-analysis), peer valuation (valuation-multiples) or market sizing for a new venture.
+description: Assesses a company's position in its industry and whether its returns can last - market definition and share with sources, industry structure and the five competitive forces, sources of advantage (switching costs, network effects, scale, intangible assets, cost position), evidence from returns, margins and pricing against peers, and threats that could erode the position. Use when a user asks "does this company have a moat?", "who are its competitors?", "can it keep its margins?", "how competitive is the industry?" Not for how the company makes money internally (business-model-analysis), peer valuation (valuation-multiples) or estimating the size of a market (market-sizing).
 license: MIT
 metadata:
-  version: "0.1.2"
+  version: "0.1.3"
 ---
 
 # Competitive Positioning
@@ -26,7 +26,7 @@ invented.
 
 - How this company's revenue and costs work → `business-model-analysis`.
 - Peer valuation → `valuation-multiples`.
-- Sizing a market for a start-up: this skill assumes an existing industry.
+- Estimating how big a market is, including a new one → `market-sizing`.
 
 ## Inputs
 
@@ -134,6 +134,6 @@ Optional further reading in the full repository. This skill works without
 it.
 
 - Skills: `business-model-analysis`, `profitability-efficiency-analysis`,
-  `valuation-multiples`, `investment-thesis`
+  `valuation-multiples`, `investment-thesis`, `market-sizing`
 - Source: Porter, M. E. "How Competitive Forces Shape Strategy." *Harvard
   Business Review*, 57(2), 137-145 (1979).

@@ -2,8 +2,8 @@
 
 Milestones follow the fifteen build prompts used to create the bundle.
 "Build prompt N" and "Prompt N" below refer to that plan. The prompt file
-was removed after release 0.15.0 and stays in the Git history at tag
-`v0.15.0` (`trading-research-skills-build-prompts.md`).
+(`trading-research-skills-build-prompts.md`) was removed in release 0.15.0
+and stays in the Git history (commit e685b5b).
 
 ## Milestones
 

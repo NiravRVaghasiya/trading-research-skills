@@ -6,11 +6,6 @@ All notable changes are recorded here. The project uses
 
 ## [Unreleased]
 
-### Removed
-- `trading-research-skills-build-prompts.md`, the plan used to build the
-  bundle. It is not part of the bundle; it remains in the history at tag
-  `v0.15.0`. `ROADMAP.md` says where its prompt numbers come from.
-
 ## [0.15.0] - 2026-12-21
 
 Final content, research and safety audit (build prompt 15). Verdict:
@@ -35,6 +30,11 @@ method, the eight defects and nine open limitations are in
   `competitive-positioning` 0.1.2 cites Porter's original *HBR* article
   instead of an unverifiable reprint; `backtest-overfitting-probability`
   0.1.2 gives the CSCV paper's volume and pages (reference 0.1.1).
+
+### Removed
+- `trading-research-skills-build-prompts.md`, the plan used to build the
+  bundle. It is not part of the bundle; it remains in the Git history (commit
+  e685b5b). `ROADMAP.md` says where its prompt numbers come from.
 
 ### Changed
 - `README.md`: status is now v0.15.0, ready with documented limitations,

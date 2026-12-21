@@ -6,6 +6,12 @@ All notable changes are recorded here. The project uses
 
 ## [Unreleased]
 
+### Changed
+- `README.md` redesigned: badges, at-a-glance counts, a quick start, install
+  steps for each documented assistant (with tested copy commands for
+  PowerShell and bash), example requests, a "which skill do I need" table,
+  and the status and limitations kept visible.
+
 ## [0.15.0] - 2026-12-21
 
 Final content, research and safety audit (build prompt 15). Verdict:
